@@ -44,4 +44,8 @@ Native Omarchy `colors.toml` (all 26 core keys + 4 boot/login `splash_*` keys):
 
 ## Credits & License
 
-Original ship bow photography by Guy Dahan ([Bulkhead Studio](https://bulkhead.studio)). Atmospheric sky backdrops (`g87g2e`, `k9g51q`, `2eejry`) sourced via [Wallhaven](https://wallhaven.cc) and color-graded to match the Steelbow palette. Released under the [MIT License](LICENSE).
+- **Ship bow photography & theme:** Original photograph by Guy Dahan ([Bulkhead Studio](https://bulkhead.studio)), released under the [MIT License](LICENSE).
+- **Sky backdrops (CC0 Public Domain):** Upward-projected from 8K HDRIs on [Poly Haven](https://polyhaven.com/license) (CC0 1.0 — unrestricted commercial and non-commercial redistribution):
+  - Day (`1-steelbow`): [`kloppenheim_05_puresky`](https://polyhaven.com/a/kloppenheim_05_puresky)
+  - Night (`2-night-watch`): [`kloppenheim_02_puresky`](https://polyhaven.com/a/kloppenheim_02_puresky)
+  - Storm (`3-stormfront`): [`approaching_storm`](https://polyhaven.com/a/approaching_storm)
