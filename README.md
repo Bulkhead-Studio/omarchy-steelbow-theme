@@ -13,13 +13,13 @@ omarchy theme set "Steelbow"
 
 ## Wallpapers & Native Motion
 
-Steelbow ships a cohesive three-weather 4K (`3840x2160`) trilogy centered on the same dead-vertical brushed-steel ship keel—each paired with a native 4K Omarchy Wallpaper Engine (`owe`) loop (plus a boot/switch intro):
+Steelbow ships a pixel-locked three-weather 4K (`3840x2160`) trilogy centered on the exact same dead-vertical steel ship keel—each with identical keel position, pull-back intro animation (`intros/`), and seamless ambient loop (`loops/`), changing only sky, weather, and lighting around it:
 
-| Background | Weather & Mood | Companion Motion |
+| Background | Weather & Mood | Native 4K OWE Motion |
 |---|---|---|
-| `1-steelbow.webp` | Clear Mediterranean cobalt day & sunlit steel ridge | `intros/1-steelbow.mp4` 4K pull-back reveal + `loops/1-steelbow.mp4` 16 s 4K seamless parallax zoom & cloud drift |
-| `2-night-watch.webp` | Moonlit midnight blue hour & silver-lit stem | `loops/2-night-watch.mp4` 16 s 4K seamless midnight cloud drift & subtle zoom |
-| `3-stormfront.webp` | Approaching maritime squall & towering cumulonimbus | `loops/3-stormfront.mp4` 16 s 4K storm-cloud drift, parallax zoom & subtle distant in-cloud lightning glow |
+| `1-steelbow.webp` | Clear Mediterranean cobalt day & sunlit steel ridge | `intros/1-steelbow.mp4` pull-back reveal + `loops/1-steelbow.mp4` 16 s parallax zoom & cloud drift |
+| `2-night-watch.webp` | Moonlit midnight blue hour & silver-lit stem | `intros/2-night-watch.mp4` pull-back reveal + `loops/2-night-watch.mp4` 16 s parallax zoom & midnight cloud drift |
+| `3-stormfront.webp` | Approaching maritime squall & towering cumulonimbus | `intros/3-stormfront.mp4` pull-back reveal + `loops/3-stormfront.mp4` 16 s parallax zoom, storm drift & distant sheet-lightning glow |
 
 Cycle backgrounds at any time with `Super + Ctrl + Space` (`omarchy theme bg next`).
 
