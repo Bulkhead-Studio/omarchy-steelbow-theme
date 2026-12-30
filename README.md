@@ -13,14 +13,13 @@ omarchy theme set "Steelbow"
 
 ## Wallpapers & Native Motion
 
-Steelbow ships four true 4K (`3840x2160`) WebP stills—every subject from original photography—plus native 4K Omarchy Wallpaper Engine (`owe`) companion loops and boot intro:
+Steelbow ships a cohesive three-weather 4K (`3840x2160`) trilogy centered on the same dead-vertical brushed-steel ship keel—each paired with a native 4K Omarchy Wallpaper Engine (`owe`) loop (plus a boot/switch intro):
 
-| Background | Mood | Companion Motion |
+| Background | Weather & Mood | Companion Motion |
 |---|---|---|
-| `1-steelbow.webp` | Sunlit brushed naval steel prow (dead-vertical keel) & cobalt sky | `intros/1-steelbow.mp4` 4K pull-back reveal + `loops/1-steelbow.mp4` 16 s 4K seamless parallax zoom & cloud drift |
-| `2-night-watch.webp` | Midnight blue-hour prow with cool silver ridge light | `loops/2-night-watch.mp4` 16 s 4K seamless midnight cloud drift & subtle zoom |
-| `3-offshore.webp` | Offshore steel platform in Mediterranean cobalt dusk | `loops/3-offshore.mp4` 16 s 4K sea-mist drift, ocean shimmer & pulsing amber beacons |
-| `4-hull.webp` | Sculpted steel bow & burnt-oxide dome emerging from cobalt sea mist | `loops/4-hull.mp4` 16 s 4K parallax zoom, drifting twilight mist & glassy ocean shimmer |
+| `1-steelbow.webp` | Clear Mediterranean cobalt day & sunlit steel ridge | `intros/1-steelbow.mp4` 4K pull-back reveal + `loops/1-steelbow.mp4` 16 s 4K seamless parallax zoom & cloud drift |
+| `2-night-watch.webp` | Moonlit midnight blue hour & silver-lit stem | `loops/2-night-watch.mp4` 16 s 4K seamless midnight cloud drift & subtle zoom |
+| `3-stormfront.webp` | Approaching maritime squall & towering cumulonimbus | `loops/3-stormfront.mp4` 16 s 4K storm-cloud drift, parallax zoom & subtle distant in-cloud lightning glow |
 
 Cycle backgrounds at any time with `Super + Ctrl + Space` (`omarchy theme bg next`).
 
@@ -45,4 +44,4 @@ Native Omarchy `colors.toml` (all 26 core keys + 4 boot/login `splash_*` keys):
 
 ## Credits & License
 
-Ship bow, offshore platform, and hull photography by Guy Dahan ([Bulkhead Studio](https://bulkhead.studio)). Atmospheric sky and misty horizon backdrops (`g87g2e`, `k9g51q`, `gj9vxd`) sourced via [Wallhaven](https://wallhaven.cc) and color-graded to match the Steelbow palette. Released under the [MIT License](LICENSE).
+Original ship bow photography by Guy Dahan ([Bulkhead Studio](https://bulkhead.studio)). Atmospheric sky backdrops (`g87g2e`, `k9g51q`, `2eejry`) sourced via [Wallhaven](https://wallhaven.cc) and color-graded to match the Steelbow palette. Released under the [MIT License](LICENSE).
